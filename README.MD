@@ -23,6 +23,8 @@
 
 - 📫 Pertemuan 5 **SKENARIO USE CASE: DARI DIAGRAM KE LANGKAH KEGIATAN**
 
+- 📫 Pertemuan 6 **ACTIVITY DIAGRAM: DARI SKENARIO KE ALUR AKTIVITAS**
+
 - ⚡ Fun fact **I'm friendly, outgoing, kind-hearted, and effortlessly pretty. My personality is basically sunshine with a little bit of sass. ☀️💅**
 
 <h3 align="left">Connect with me:</h3>
