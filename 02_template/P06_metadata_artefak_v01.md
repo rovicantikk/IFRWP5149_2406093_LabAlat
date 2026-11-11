@@ -5,7 +5,7 @@
 |Sumber kebutuhan |:|              LAB-R01; LAB-R02               |
 |Jenis/status     |:|      SKENARIO KE ALUR AKTIVITAS       |
 |Kakas            |:|                   drow.io            |
-|Pembuat          |:|          yusepnurholis - 2406095            |
+|Pembuat          |:|          rovi aulia - 2406093            |
 |Versi dan tanggal|:|         v01 / 04 - 11 -2026          |
 |Asumsi           |:|Hak akses sesuai; autentikasi di luar latihan|
 |Pemeriksaan      |:|               [hasil review]                |

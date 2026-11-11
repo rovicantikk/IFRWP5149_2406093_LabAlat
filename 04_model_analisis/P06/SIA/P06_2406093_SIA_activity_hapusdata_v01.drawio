@@ -1,0 +1,64 @@
+<mxfile host="65bd71144e">
+    <diagram id="CksGeFt0spEA3xWujtco" name="Page-1">
+        <mxGraphModel dx="1102" dy="775" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="pool_admin" parent="1" style="shape=swimlane;horizontal=1;startSize=30;container=1;collapsible=0;rounded=0;fontSize=12;fontStyle=1;" value="Admin Akademik" vertex="1">
+                    <mxGeometry height="560" width="260" x="80" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="act1" parent="pool_admin" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;" value="Mengkonfirmasi penghapusan data mahasiswa (merujuk UC10)" vertex="1">
+                    <mxGeometry height="50" width="200" x="30" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" edge="1" parent="pool_admin" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="act1" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="130" y="80" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c67C8LPFrFIg1dgIimkB-1" parent="pool_admin" style="ellipse;fillColor=strokeColor;html=1;" value="" vertex="1">
+                    <mxGeometry height="30" width="30" x="115" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="pool_system" parent="1" style="shape=swimlane;horizontal=1;startSize=30;container=1;collapsible=0;rounded=0;fontSize=12;fontStyle=1;" value="Sistem" vertex="1">
+                    <mxGeometry height="560" width="300" x="340" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="act2" parent="pool_system" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;" value="Memeriksa tidak ada data akademik aktif &amp; hapus data" vertex="1">
+                    <mxGeometry height="50" width="200" x="50" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="dec1" parent="pool_system" style="rhombus;whiteSpace=wrap;html=1;" value="Memiliki Data&#xa;Akademik Aktif?" vertex="1">
+                    <mxGeometry height="80" width="135" x="82.5" y="270" as="geometry"/>
+                </mxCell>
+                <mxCell id="act3" parent="pool_system" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#d5e8d4;strokeColor=#82b366;" value="Data mahasiswa berhasil terhapus" vertex="1">
+                    <mxGeometry height="50" width="130" x="10" y="390" as="geometry"/>
+                </mxCell>
+                <mxCell id="act4" parent="pool_system" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#f8cecc;strokeColor=#b85450;" value="Menolak penghapusan &amp; tampilkan pesan data aktif" vertex="1">
+                    <mxGeometry height="50" width="130" x="155" y="390" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" edge="1" parent="pool_system" source="act2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="dec1" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e4" edge="1" parent="pool_system" source="dec1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="act3" value="Tidak Ada">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e5" edge="1" parent="pool_system" source="dec1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="act4" value="Ada">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e6" edge="1" parent="pool_system" source="act3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="150" y="480" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e7" edge="1" parent="pool_system" source="act4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="150" y="480" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c67C8LPFrFIg1dgIimkB-2" parent="pool_system" style="ellipse;html=1;shape=endState;fillColor=strokeColor;" value="" vertex="1">
+                    <mxGeometry height="30" width="30" x="135" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2" edge="1" parent="1" source="act1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="act2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
