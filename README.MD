@@ -25,6 +25,8 @@
 
 - 📫 Pertemuan 6 **ACTIVITY DIAGRAM: DARI SKENARIO KE ALUR AKTIVITAS**
 
+- 📫 Pertemuan 7 **SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN SKENARIO DAN KANDIDAT CLASS**
+
 - ⚡ Fun fact **I'm friendly, outgoing, kind-hearted, and effortlessly pretty. My personality is basically sunshine with a little bit of sass. ☀️💅**
 
 <h3 align="left">Connect with me:</h3>
