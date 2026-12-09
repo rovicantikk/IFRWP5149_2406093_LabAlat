@@ -29,6 +29,8 @@
 
 - 📫 Pertemuan 8 **CLASS DIAGRAM DESAIN: DARI KEBUTUHAN DAN SKENARIO KE MODEL DESAIN**
 
+- 📫 Pertemuan 9 **COMPONENT DIAGRAM: DARI CLASS DAN PACKAGE KE KOMPONEN PERANGKAT LUNAK**
+
 - ⚡ Fun fact **I'm friendly, outgoing, kind-hearted, and effortlessly pretty. My personality is basically sunshine with a little bit of sass. ☀️💅**
 
 <h3 align="left">Connect with me:</h3>
